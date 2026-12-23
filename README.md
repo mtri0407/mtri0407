@@ -18,10 +18,11 @@
 
 ### ⚡ At a glance
 
-- 🏫 **Founder & CEO of a tutoring company**: I lead a ~10-person team of elite tutors (National Gifted Student prize winners, SAT 1590, IELTS 8.0) and built its entire software platform myself. 20,000,000 VND revenue in month one, 54 releases in 6 months.
-- 🧱 **42,000+ lines of production code** in one system: a 26k-line SPA and a 16k-line backend with 200+ API actions.
-- 🚀 **3.3 s → 41 ms** response time after moving read traffic to the edge (Cloudflare Workers + D1) without rewriting the backend.
-- 🧪 **1,500+ automated checks** gate every deploy, including security analyzers I wrote myself.
+- 🏫 **Founder & CEO of a tutoring company**: I lead a team of ~15 and built the platform it runs on as sole developer. 50M+ VND revenue, 100+ production releases.
+- 🤖 **Mesocycle, an AI agent built solo in 9 days** for the Meta Global AI Developer Hackathon (selected from 34,000+ applicants): 239 of 240 evaluation runs passed with zero rule violations.
+- 🧱 **300+ API actions** with role-based access behind one production system.
+- 🚀 **Session checks from 2.5 s to 0.27 s**, and a cached public endpoint from 3.3 s to 41 ms, after migrating to Cloudflare Workers + D1 without rewriting the business logic.
+- 🧪 **3,800+ automated assertions** gate every deploy, including security analyzers I wrote myself.
 - 🏋️ **3 years of academic and athletic coaching** with 30+ client feedback.
 - 🎯 **SAT 1580/1600** first attempt  · 🥇 **Gold, Squat 190 kg**, VPF National Championship 2025.
 
@@ -29,8 +30,16 @@
 
 ### 🔨 Featured projects
 
+#### [Mesocycle](https://github.com/mtri0407/mesocycle) · [live app](https://mesocycle.minhtriphamnguyen69.workers.dev)
+An AI agent that re-plans a broken day. Built solo for the Meta Global AI Developer Hackathon, Indie Track (Oct to Nov 2026).
+
+- The agent acts only through tools that code validates: 239 of 240 evaluation runs passed on two models, including prompt-injection attacks, with zero rule violations.
+- A typical agent turn went from 9.9 s to about 3 s; the planner is covered by 138 unit tests and a 100,000-day simulation.
+
+`JavaScript` `Cloudflare Workers` `LLM tool calling` `Model evaluation`
+
 #### [Greysteel Education Platform](https://github.com/mtri0407/greysteel-showcase) · [live site](https://thegreysteel.com)
-The operating system of my tutoring center: marketing site, sign-up with email OTP, recruitment pipeline with auto-scoring, recurring class scheduling, homework, practice tests with seven question types, payroll and fund allocation, document vault, video lessons and an AI team. 40+ accounts across 5 roles use it daily.
+The operating system of my tutoring center: marketing site, sign-up with email OTP, recruitment pipeline with auto-scoring, recurring class scheduling, homework, practice tests with seven question types, payroll and fund allocation, document vault, video lessons and an AI team. Tutors, students, HR and admins each see the tools for their role.
 
 - **Edge migration without a rewrite**: a build tool runs the *same* backend on Cloudflare Workers with a D1 data layer; a diff tool proves both servers return identical results.
 - **AI in real workflows**: essay grading against official IELTS / DELF rubrics (tutor must approve), exam-file import that chunks long documents into structured questions, a sales chatbot and a marketing assistant.
@@ -43,7 +52,7 @@ A planner that merges the Eisenhower Matrix with athletic periodization. Goals b
 
 - Serverless Google OAuth 2.0 (HttpOnly refresh cookies, CSRF state), data stored in each user's own Drive.
 - Claude API assistant that proposes changes through tool calls, applied only after approval and undoable.
-- 118 unit tests + end-to-end Playwright tests against a fake Google server I wrote.
+- Unit tests + end-to-end Playwright tests against a fake Google server I wrote.
 
 `JavaScript PWA` `Netlify Functions` `Google Calendar & Drive APIs` `Claude API`
 
@@ -59,7 +68,10 @@ Control code for the 2-DOF robot arm of my VEX Robotics Competition team (Apr to
 | When | What |
 |---|---|
 | Sep 2026 → | **HUST**, Bachelor in Information Technology French-Vietnamese Excellent Engineer Program (IT-EP) |
-| Apr 2026 → | **Founder & CEO, Lead Developer**, Greysteel Education: lead a ~10-person team (tutors and HR), hiring, processes and payroll, while building the whole platform |
+| Apr 2026 → | **Founder & CEO, Lead Developer**, Greysteel Education: lead a team of ~15, hiring, processes and payroll, while building the whole platform |
+| Nov 2026 → | **Volunteer Developer**, HUST Youth Union management platform (React / TypeScript): 3 QA-reported bugs fixed and submitted as pull requests with regression tests |
+| Oct 2026 → | **Head of Organization & Inspection**, First-Year Student Committee (K71), HUST |
+| Oct 2026 → Nov 2026 | **Meta Global AI Developer Hackathon**, Indie Track: designed, built and submitted Mesocycle solo |
 | Apr 2026 → Aug 2026 | **Control Systems Developer**, VEX V5 robotics team |
 | Nov 2025 → | **National Sub-Junior Athlete (U74)**, Vietnam Powerlifting Federation |
 | 2024 → | **Head Coach**, Greysteel Performance & Coaching: 3 years of coaching, **30+ client feedback** on documented results; data-driven training system in Google Sheets; coached an athlete to 1 Gold + 3 Silver (93 → 82 kg bodyweight, Squat 180 → 210 kg) |
@@ -67,10 +79,10 @@ Control code for the 2-DOF robot arm of my VEX Robotics Competition team (Apr to
 
 ### 🧰 Skills
 
-- **Languages**: JavaScript (ES modules, Node.js), HTML/CSS, SQL (SQLite / D1), Google Apps Script, C/C++ (learning)
+- **Languages**: JavaScript (ES modules, Node.js), HTML/CSS, SQL (SQLite / D1), Google Apps Script · familiar with React, TypeScript, C++
 - **Platforms**: Cloudflare Workers, D1, R2, Workers AI · Netlify Functions · Google Workspace APIs · OAuth 2.0
 - **Practices**: system architecture, schema design and migrations, web security, automated testing, LLM integration, AI-assisted development
-- **Spoken**: Vietnamese (native) · English (fluent, SAT 1580) · French (proficient, DELF B1/B2, 12-year bilingual program)
+- **Spoken**: Vietnamese (native) · English (fluent, SAT 1580) · French (B2, 12-year bilingual program)
 
 ### 🏅 Honors
 
@@ -92,7 +104,8 @@ Control code for the 2-DOF robot arm of my VEX Robotics Competition team (Apr to
 <br>
 
 Mình là **Phạm Nguyễn Minh Trí**, sinh viên Công nghệ thông tin tại Đại học Bách khoa Hà Nội, cựu học sinh hệ Song ngữ Pháp THPT Chuyên Trần Phú, Hải Phòng.
-- **Founder & CEO Greysteel Education**: lãnh đạo đội ngũ khoảng 10 người (tutor đạt giải HSG Quốc gia, SAT 1590, IELTS 8.0), đồng thời tự xây toàn bộ nền tảng vận hành trung tâm (hơn 42.000 dòng code, hơn 200 hành động API, 54 phiên bản trong 6 tháng).
+- **Founder & CEO Greysteel Education**: lãnh đạo đội ngũ khoảng 15 người, đồng thời tự xây nền tảng vận hành trung tâm (hơn 300 hành động API, hơn 100 phiên bản), doanh thu hơn 50 triệu đồng.
+- **Mesocycle**: AI agent xếp lại lịch cho một ngày bị vỡ kế hoạch, làm một mình trong 9 ngày cho Meta Global AI Developer Hackathon.
 - Đưa AI vào quy trình dạy học: chấm thử bài viết theo khung IELTS, DELF; tách đề từ tệp; chatbot tư vấn.
 - **Greysteel Tasks**: app lập kế hoạch kết hợp ma trận Eisenhower với chu kỳ tập luyện thể thao, tự xếp bù lịch và đồng bộ Google Calendar.
 - **Coaching**: 3 năm huấn luyện học tập và thể hình, hơn 30 feedback kết quả từ học viên.
