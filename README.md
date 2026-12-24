@@ -24,7 +24,7 @@
 - 🚀 **Session checks from 2.5 s to 0.27 s**, and a cached public endpoint from 3.3 s to 41 ms, after migrating to Cloudflare Workers + D1 without rewriting the business logic.
 - 🧪 **3,800+ automated assertions** gate every deploy, including security analyzers I wrote myself.
 - 🏋️ **3 years of academic and athletic coaching** with 30+ client feedback.
-- 🎯 **SAT 1580/1600** first attempt  · 🥇 **Gold, Squat 190 kg**, VPF National Championship 2025.
+- 🎯 **SAT 1580/1600** first attempt  · 🥇 **Gold, Squat 195 kg**, VPF National Championship 2025.
 
 ---
 
@@ -68,12 +68,13 @@ Control code for the 2-DOF robot arm of my VEX Robotics Competition team (Apr to
 | When | What |
 |---|---|
 | Sep 2026 → | **HUST**, Bachelor in Information Technology French-Vietnamese Excellent Engineer Program (IT-EP) |
-| Apr 2026 → | **Founder & CEO, Lead Developer**, Greysteel Education: lead a team of ~15, hiring, processes and payroll, while building the whole platform |
+| Apr 2026 → | **Sole Developer**, Greysteel Education: designed, built and run the whole platform |
 | Nov 2026 → | **Volunteer Developer**, HUST Youth Union management platform (React / TypeScript): 3 QA-reported bugs fixed and submitted as pull requests with regression tests |
 | Oct 2026 → | **Head of Organization & Inspection**, First-Year Student Committee (K71), HUST |
 | Oct 2026 → Nov 2026 | **Meta Global AI Developer Hackathon**, Indie Track: designed, built and submitted Mesocycle solo |
 | Apr 2026 → Aug 2026 | **Control Systems Developer**, VEX V5 robotics team |
 | Nov 2025 → | **National Sub-Junior Athlete (U74)**, Vietnam Powerlifting Federation |
+| Apr 2025 → | **Founder & CEO**, Greysteel Education: lead a team of ~15, own pricing, hiring, processes and payroll |
 | 2024 → | **Head Coach**, Greysteel Performance & Coaching: 3 years of coaching, **30+ client feedback** on documented results; data-driven training system in Google Sheets; coached an athlete to 1 Gold + 3 Silver (93 → 82 kg bodyweight, Squat 180 → 210 kg) |
 | Jun 2026 | Graduated **Tran Phu High School for the Gifted**, Bilingual French-Vietnamese track |
 
@@ -87,14 +88,14 @@ Control code for the 2-DOF robot arm of my VEX Robotics Competition team (Apr to
 ### 🏅 Honors
 
 - SAT 1580/1600 (790 Math, 790 Reading & Writing), first attempt
-- Gold Medal Squat (190 kg) and Silver Medal Total, U74 Sub-Junior, VPF National Championship 2025
+- Gold Medal Squat (195 kg) and Silver Medal Total, U74 Sub-Junior, VPF National Championship 2025
 - 1st Prize, school selection round for the Geography team competing in the City Gifted Student Competition (9.63/10 after 14 days of preparation)
 
 ### 📫 Reach me
 
 📧 [minhtriphamnguyen69@gmail.com](mailto:minhtriphamnguyen69@gmail.com) · 🌐 [thegreysteel.com](https://thegreysteel.com)
 
-🎬 [TikTok @mtri.pham](https://www.tiktok.com/@mtri.pham) (1.8K followers, 125K likes) · 📸 [Instagram @triward](https://www.instagram.com/triward/) (950 followers) · 🧵 [Threads @mtri.prv](https://www.threads.com/@mtri.prv)
+💼 [LinkedIn](https://www.linkedin.com/in/mtri0407)
 
 ---
 
